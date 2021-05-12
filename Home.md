@@ -1,6 +1,5 @@
 Welcome to the ANSIBLE wiki!
 > Introduction
-
-Overview of ansible
-Installing ansible
+1. Overview of ansible
+2. Installing ansible
 
